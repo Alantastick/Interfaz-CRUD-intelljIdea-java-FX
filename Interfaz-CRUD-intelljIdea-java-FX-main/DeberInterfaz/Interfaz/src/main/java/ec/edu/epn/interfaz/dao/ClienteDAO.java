@@ -113,7 +113,7 @@ public class ClienteDAO {
             // Rellena los primeros 9 signos '?' con los datos actualizados del cliente
             asignarDatos(ps, c);
             // Asigna el ID del cliente para la cláusula WHERE
-            ps.setInt(1,c.getId());
+            ps.setInt(10,c.getId());
             // Ejecuta la actualización en la base de datos
             ps.executeUpdate();
         }finally {
